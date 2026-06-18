@@ -1,0 +1,24 @@
+{
+  "formats": {
+    "100mL": {
+      "volume_nominal": 100,
+      "limite_inf": 96.0,
+      "limite_sup": 104.0
+    },
+    "250mL": {
+      "volume_nominal": 250,
+      "limite_inf": 241.0,
+      "limite_sup": 259.0
+    },
+    "400mL": {
+      "volume_nominal": 400,
+      "limite_inf": 388.0,
+      "limite_sup": 412.0
+    },
+    "500mL": {
+      "volume_nominal": 500,
+      "limite_inf": 485.0,
+      "limite_sup": 515.0
+    }
+  }
+}
